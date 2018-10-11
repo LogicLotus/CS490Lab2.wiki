@@ -1,13 +1,12 @@
 Welcome to the CS490Lab2 wiki!
 
-We are using an anaconda 3.6 environment which makes it simple to import BeautifulSoup, Numpy, SciKitLearn, but you can just install it by running pip install beautifulsoup4 or by using another python package manager of your choice
+We are using an anaconda 3.6 environment which makes it simple to import all of the necessary libraries.  There is no user input needed for any of the files.  All of the necessary information and data is loaded in by each of the different scripts.  
 
-The fileDifference.py requires that you have two text files named file1.txt and file2.txt in the same directory.
+Necessary libraries to install (if not already completed)
+sklearn
+numpy
+matplotlib
+nltk
+collections
 
-The search_string.py requires the user to input a string for the code to search through.
-
-Necessary text files are included in the repository and should stay in the same directory that the .py files are stored in.
-
-Other than that running the code should be very straightforward. Enjoy!
-
-Edit: Here is a link to the overview video of the code [https://youtu.be/7k49sj1mnig](https://youtu.be/7k49sj1mnig)
+After those are installed it should be ready to run!
