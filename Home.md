@@ -9,3 +9,5 @@ The search_string.py requires the user to input a string for the code to search 
 Necessary text files are included in the repository and should stay in the same directory that the .py files are stored in.
 
 Other than that running the code should be very straightforward. Enjoy!
+
+Edit: Here is a link to the overview video of the code [https://youtu.be/7k49sj1mnig](https://youtu.be/7k49sj1mnig)
